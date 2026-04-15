@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>لoving Homes - منتجع الحيوانات الأليفة الفاخر</title>
+    <meta name="description" content="منتجع فاخر للحيوانات الأليفة في هونغ كونغ. رعاية راقية، مرافق حصرية، وحزم مخصصة.">
+    <meta name="keywords" content="منتجع حيوانات أليفة, هونغ كونغ, رعاية فاخرة, تجميل, بيطري">
+    <link rel="stylesheet" href="../CSS/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@300;400;500;600&amp;display=swap" rel="stylesheet">
+</head>
+<body class="light-mode">
+    <header class="glass-header">
+        <div class="container">
+            <h1 class="logo">لoving Homes</h1>
+            <nav class="nav">
+                <ul>
+                    <li><a href="index.html">الرئيسية</a></li>
+                    <li><a href="facilities.html">المرافق</a></li>
+                    <li><a href="packages.html">الحزم</a></li>
+                    <li><a href="gallery.html">المعرض</a></li>
+                    <li><a href="about.html">من نحن</a></li>
+                    <li><a href="faq.html">الأسئلة الشائعة</a></li>
+                    <li><a href="advice.html">نصائح وإرشادات</a></li>
+                    <li><a href="contact.html">اتصل بنا</a></li>
+                </ul>
+            </nav>
+            <button id="dark-toggle" class="dark-toggle" aria-label="تبديل الوضع المظلم">
+                <span class="toggle-icon">☀️</span>
+            </button>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="hero-video-container">
+                <video autoplay muted loop playsinline>
+                    <source src="../Assets/Videos/hero-video.mp4" type="video/mp4">
+                    فيديو غير مدعوم.
+                </video>
+                <div class="hero-overlay"></div>
+                <div class="hero-content">
+                    <h2>مرحباً بك في عالم الرفاهية للحيوانات الأليفة</h2>
+                    <p>منتجع فاخر في هونغ كونغ يقدم رعاية استثنائية.</p>
+                    <button class="cta-button" onclick="scrollToBooking()">احجز الآن</button>
+                </div>
+            </div>
+        </section>
+
+        <section class="features" id="booking">
+            <div class="container">
+                <h2 class="section-title">المميزات الرئيسية</h2>
+                <div class="asymmetric-grid">
+                    <div class="feature-card">
+                        <img src="../Assets/Images/3.png" alt="غرف مدفأة فاخرة" class="feature-icon" loading="lazy">
+                        <h3>غرف مدفأة</h3>
+                        <p>بيئة مريحة وآمنة لرفيقك مع إطلالة بانورامية وتحكم في درجة الحرارة.</p>
+                    </div>
+                    <div class="feature-card large">
+                        <img src="../Assets/Images/2.png" alt="خدمات بيطرية" class="feature-icon" loading="lazy">
+                        <h3>خدمات بيطرية متقدمة</h3>
+                        <p>رعاية طبية على أعلى مستوى من الخبراء مع فحوصات دورية وطوارئ 24/7.</p>
+                    </div>
+                    <div class="feature-card">
+                        <img src="../Assets/Images/1.png" alt="تجميل فاخر" class="feature-icon" loading="lazy">
+                        <h3>تجميل فاخر</h3>
+                        <p>استرخاء كامل مع منتجات عضوية، تدليك، وعلاجات spa مخصصة.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Stats Section -->
+        <section class="stats">
+            <div class="container">
+                <div class="stats-grid">
+                    <div class="stat-item">
+                        <span class="stat-number">5+</span>
+                        <span class="stat-label">سنوات خبرة</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number">10000+</span>
+                        <span class="stat-label">حيوان أليف رُعي</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number">98%</span>
+                        <span class="stat-label">معدل رضا</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number">24/7</span>
+                        <span class="stat-label">رعاية متواصلة</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Testimonials -->
+        <section class="testimonials">
+            <div class="container">
+                <h2 class="section-title">آراء عملائنا</h2>
+                <div class="testimonial-grid">
+                    <div class="testimonial-card">
+                        <img src="../Assets/Images/4.png" alt="سارة أحمد" class="testimonial-img" loading="lazy">
+                        <p class="testimonial-text">"أفضل مكان لرفيقي! الرعاية استثنائية والمرافق فاخرة."</p>
+                        <div class="testimonial-author">سارة أحمد</div>
+                    </div>
+                    <div class="testimonial-card">
+                        <img src="../Assets/Images/5.png" alt="محمد علي" class="testimonial-img" loading="lazy">
+                        <p class="testimonial-text">"خدمة ممتازة من الوصول للاستلام. سنعود قريباً!"</p>
+                        <div class="testimonial-author">محمد علي</div>
+                    </div>
+                    <div class="testimonial-card">
+                        <img src="../Assets/Images/6.png" alt="فاطمة سالم" class="testimonial-img" loading="lazy">
+                        <p class="testimonial-text">"الفريق محترف والتجربة كانت رائعة. شكراً!"</p>
+                        <div class="testimonial-author">فاطمة سالم</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Services Teaser -->
+        <section class="services-teaser">
+            <div class="container">
+                <h2 class="section-title">خدماتنا المتنوعة</h2>
+                <div class="services-grid">
+                    <div class="service-teaser">
+                        <img src="../Assets/Images/7.png" alt="رعاية يومية" class="service-img" loading="lazy">
+                        <div class="service-content">
+                            <h4>رعاية يومية</h4>
+                            <p>رعاية كاملة مع ألعاب وتنشيط.</p>
+                        </div>
+                    </div>
+                    <div class="service-teaser">
+                        <img src="../Assets/Images/8.png" alt="تدريب" class="service-img" loading="lazy">
+                        <div class="service-content">
+                            <h4>تدريب متخصص</h4>
+                            <p>برامج تدريب مخصصة مع خبراء.</p>
+                        </div>
+                    </div>
+                    <div class="service-teaser">
+                        <img src="../Assets/Images/9.png" alt="تغذية" class="service-img" loading="lazy">
+                        <div class="service-content">
+                            <h4>تغذية مخصصة</h4>
+                            <p>وجبات عضوية حسب احتياجات الحيوان.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Booking Teaser -->
+        <section class="booking-teaser">
+            <div class="container">
+                <div class="booking-content">
+                    <h2>احجز الآن واستمتع بالرفاهية</h2>
+                    <p>ابدأ ببضع نقرات فقط</p>
+                </div>
+                <form class="booking-form" onsubmit="handleQuickBooking(event)">
+                    <input type="text" class="booking-input" placeholder="اسم الحيوان الأليف" required>
+                    <input type="date" class="booking-input" required>
+                    <input type="tel" class="booking-input" placeholder="رقم الهاتف" required>
+                    <button type="submit" class="booking-cta cta-button">احجز الآن</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&amp;copy; 2024 Loving Homes. جميع الحقوق محفوظة. هونغ كونغ.</p>
+        </div>
+    </footer>
+
+    <script src="../JS/script.js"></script>
+</body>
+</html>

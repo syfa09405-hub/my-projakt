@@ -1,0 +1,4 @@
+Assets folder ready. Add:
+- /Images: pet1.jpg to pet6-large.jpg, grooming1.jpg, etc.
+- /Videos: hero-video.mp4 (luxury resort footage)
+Use high-quality pet photos for premium feel.

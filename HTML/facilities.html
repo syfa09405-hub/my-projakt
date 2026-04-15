@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>المرافق - Loving Homes</title>
+    <meta name="description" content="اكتشف مرافقنا الفاخرة: تجميل، خدمات بيطرية، غرف مدفأة.">
+    <link rel="stylesheet" href="../CSS/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body class="light-mode">
+    <!-- Header same as index -->
+    <header class="glass-header">
+        <div class="container">
+            <h1 class="logo">Loving Homes</h1>
+            <nav class="nav">
+                <ul>
+                    <li><a href="index.html">الرئيسية</a></li>
+                    <li><a href="facilities.html" class="active">المرافق</a></li>
+                    <li><a href="packages.html">الحزم</a></li>
+                    <li><a href="gallery.html">المعرض</a></li>
+                    <li><a href="about.html">من نحن</a></li>
+                    <li><a href="faq.html">الأسئلة الشائعة</a></li>
+                    <li><a href="advice.html">نصائح وإرشادات</a></li>
+                    <li><a href="contact.html">اتصل بنا</a></li>
+                </ul>
+            </nav>
+            <button id="dark-toggle" class="dark-toggle" aria-label="تبديل الوضع المظلم">
+                <span class="toggle-icon">☀️</span>
+            </button>
+        </div>
+    </header>
+
+    <main>
+        <section class="page-hero">
+            <div class="container">
+                <h1>المرافق</h1>
+                <p>مرافق فاخرة مصممة لرفاهية حيوانك الأليف</p>
+            </div>
+        </section>
+
+        <section class="facilities-tabs">
+            <div class="container">
+                <div class="tab-buttons">
+                    <button class="tab-btn active" data-tab="grooming">التجميل</button>
+                    <button class="tab-btn" data-tab="vet">خدمات بيطرية</button>
+                    <button class="tab-btn" data-tab="rooms">غرف مدفأة</button>
+                </div>
+                <div class="tab-content">
+                    <div id="grooming" class="tab-panel active">
+                        <div class="asymmetric-grid">
+                            <div class="service-card">
+                                <img src="../Assets/Images/grooming1.jpg" alt="تدليك">
+                                <h3>تدليك واستحمام</h3>
+                                <p>منتجات عضوية فاخرة</p>
+                            </div>
+                            <div class="service-card large">
+                                <h3>صالون تجميل متقدم</h3>
+                                <p>تصميم شعر مخصص</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div id="vet" class="tab-panel">
+                        <div class="asymmetric-grid">
+                            <div class="service-card">
+                                <h3>فحوصات يومية</h3>
+                                <p>مراقبة صحية شاملة</p>
+                            </div>
+                            <div class="service-card">
+                                <h3>طوارئ 24/7</h3>
+                                <p>بيطريون متخصصون</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div id="rooms" class="tab-panel">
+                        <div class="asymmetric-grid">
+                            <div class="service-card large">
+                                <h3>غرف فاخرة</h3>
+                                <p>تكييف، تلفاز، سرير خاص</p>
+                            </div>
+                            <div class="service-card">
+                                <img src="../Assets/Images/room.jpg" alt="غرفة">
+                                <h3>إطلالة بانورامية</h3>
+                                <p>راحة مطلقة</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2024 Loving Homes. جميع الحقوق محفوظة.</p>
+        </div>
+    </footer>
+
+    <script src="../JS/script.js"></script>
+</body>
+</html>

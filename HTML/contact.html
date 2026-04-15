@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>اتصل بنا - Loving Homes</title>
+    <meta name="description" content="اتصل معنا أو قم بالحجز. خريطة الموقع في هونغ كونغ.">
+    <link rel="stylesheet" href="../CSS/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body class="light-mode">
+    <header class="glass-header">
+        <div class="container">
+            <h1 class="logo">Loving Homes</h1>
+            <nav class="nav">
+                <ul>
+                    <li><a href="index.html">الرئيسية</a></li>
+                    <li><a href="facilities.html">المرافق</a></li>
+                    <li><a href="packages.html">الحزم</a></li>
+                    <li><a href="gallery.html">المعرض</a></li>
+                    <li><a href="about.html">من نحن</a></li>
+                    <li><a href="faq.html">الأسئلة الشائعة</a></li>
+                    <li><a href="advice.html">نصائح وإرشادات</a></li>
+                    <li><a href="contact.html" class="active">اتصل بنا</a></li>
+                </ul>
+            </nav>
+            <button id="dark-toggle" class="dark-toggle">
+                <span class="toggle-icon">☀️</span>
+            </button>
+        </div>
+    </header>
+
+    <main>
+        <section class="page-hero">
+            <div class="container">
+                <h1>اتصل بنا</h1>
+            </div>
+        </section>
+
+        <section class="contact-section">
+            <div class="container">
+                <div class="contact-grid">
+                    <div class="contact-form">
+                        <h2>أرسل رسالتك</h2>
+                        <form id="contact-form">
+                            <div class="form-group floating-label">
+                                <input type="text" id="name" required>
+                                <label for="name">الاسم</label>
+                            </div>
+                            <div class="form-group floating-label">
+                                <input type="email" id="email" required>
+                                <label for="email">البريد الإلكتروني</label>
+                            </div>
+                            <div class="form-group floating-label">
+                                <input type="tel" id="phone">
+                                <label for="phone">الهاتف</label>
+                            </div>
+                            <div class="form-group floating-label">
+                                <select id="service" required>
+                                    <option value="">نوع الخدمة</option>
+                                    <option value="grooming">تجميل</option>
+                                    <option value="boarding">إقامة</option>
+                                    <option value="vet">بيطري</option>
+                                    <option value="other">أخرى</option>
+                                </select>
+                            </div>
+                            <div class="form-group floating-label">
+                                <textarea id="message" rows="5" required></textarea>
+                                <label for="message">الرسالة</label>
+                            </div>
+                            <button type="submit" class="cta-button full-width">إرسال</button>
+                        </form>
+                    </div>
+                    <div class="contact-info">
+                        <div class="info-card">
+                            <h3>معلومات الاتصال</h3>
+                            <p><strong>الهاتف:</strong> +852 1234 5678</p>
+                            <p><strong>البريد:</strong> hello@lovinghomes.hk</p>
+                            <p><strong>العنوان:</strong> 88 Peak Road, The Peak, Hong Kong</p>
+                        </div>
+                        <div class="map-container">
+                            <iframe 
+                                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d16180.625135499023!2d114.155279!3d22.267413!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x340400174e8e!2zVGhlIFB!5e0!3m2!1sen!2shk!4v1690000000000"
+                                class="map" allowfullscreen loading="lazy">
+                            </iframe>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2024 Loving Homes. جميع الحقوق محفوظة. هونغ كونغ.</p>
+        </div>
+    </footer>
+
+    <script src="../JS/script.js"></script>
+</body>
+</html>

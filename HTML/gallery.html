@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>المعرض - Loving Homes</title>
+    <meta name="description" content="صور من منتجعنا الفاخر وأصدقائنا الموفين.">
+    <link rel="stylesheet" href="../CSS/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body class="light-mode">
+    <header class="glass-header">
+        <div class="container">
+            <h1 class="logo">Loving Homes</h1>
+            <nav class="nav">
+                <ul>
+                    <li><a href="index.html">الرئيسية</a></li>
+                    <li><a href="facilities.html">المرافق</a></li>
+                    <li><a href="packages.html">الحزم</a></li>
+                    <li><a href="gallery.html" class="active">المعرض</a></li>
+                    <li><a href="about.html">من نحن</a></li>
+                    <li><a href="faq.html">الأسئلة الشائعة</a></li>
+                    <li><a href="advice.html">نصائح وإرشادات</a></li>
+                    <li><a href="contact.html">اتصل بنا</a></li>
+                </ul>
+            </nav>
+            <button id="dark-toggle" class="dark-toggle">
+                <span class="toggle-icon">☀️</span>
+            </button>
+        </div>
+    </header>
+
+    <main>
+        <section class="page-hero">
+            <div class="container">
+                <h1>المعرض</h1>
+                <p>لحظات سعادة من عائلتنا الكبيرة</p>
+            </div>
+        </section>
+
+        <section class="masonry-gallery">
+            <div class="container">
+                <div class="gallery-grid">
+                    <div class="gallery-item tall">
+                        <img src="../Assets/Images/pet1.jpg" alt="حيوان أليف سعيد" data-lightbox="../Assets/Images/pet1-large.jpg">
+                        <div class="overlay">
+                            <span class="view-btn">عرض</span>
+                        </div>
+                    </div>
+                    <div class="gallery-item">
+                        <img src="../Assets/Images/pet2.jpg" alt="لعب" data-lightbox="../Assets/Images/pet2-large.jpg">
+                        <div class="overlay">
+                            <span class="view-btn">عرض</span>
+                        </div>
+                    </div>
+                    <div class="gallery-item">
+                        <img src="../Assets/Images/pet3.jpg" alt="استرخاء" data-lightbox="../Assets/Images/pet3-large.jpg">
+                        <div class="overlay">
+                            <span class="view-btn">عرض</span>
+                        </div>
+                    </div>
+                    <div class="gallery-item tall">
+                        <img src="../Assets/Images/pet4.jpg" alt="مجموعة" data-lightbox="../Assets/Images/pet4-large.jpg">
+                        <div class="overlay">
+                            <span class="view-btn">عرض</span>
+                        </div>
+                    </div>
+                    <div class="gallery-item">
+                        <img src="../Assets/Images/pet5.jpg" alt="طعام" data-lightbox="../Assets/Images/pet5-large.jpg">
+                        <div class="overlay">
+                            <span class="view-btn">عرض</span>
+                        </div>
+                    </div>
+                    <div class="gallery-item">
+                        <img src="../Assets/Images/pet6.jpg" alt="نوم" data-lightbox="../Assets/Images/pet6-large.jpg">
+                        <div class="overlay">
+                            <span class="view-btn">عرض</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Promo Video Section -->
+        <section class="video-gallery">
+            <div class="container">
+                <h2 class="section-title">فيديو من منتجعنا</h2>
+                <div class="video-container">
+                    <video controls preload="metadata" poster="../Assets/Images/pet1.jpg">
+                        <source src="../Assets/Videos/promo.mp4" type="video/mp4">
+                        فيديو غير مدعوم.
+                    </video>
+                </div>
+            </div>
+        </section>
+
+        <!-- Lightbox Modal -->
+        <div id="lightbox" class="lightbox">
+            <span class="close">&times;</span>
+            <img id="lightbox-img" src="" alt="">
+            <nav class="lightbox-nav">
+                <button id="prev"><</button>
+                <button id="next">></button>
+            </nav>
+        </div>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2024 Loving Homes. جميع الحقوق محفوظة.</p>
+        </div>
+    </footer>
+
+    <script src="../JS/script.js"></script>
+</body>
+</html>
